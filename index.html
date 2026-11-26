@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KicksStore - Toko Sepatu Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigasi -->
+    <header>
+        <div class="container nav-container">
+            <h1 class="logo">Kicks<span>Store</span></h1>
+            <button id="cart-btn" class="cart-btn">
+                🛒 Keranjang (<span id="cart-count">0</span>)
+            </button>
+        </div>
+    </header>
+
+    <!-- Banner Utama -->
+    <section class="hero">
+        <div class="container">
+            <h2>Langkah Nyaman, Gaya Maksimal</h2>
+            <p>Koleksi sneakers dan sepatu kasual pilihan terbaik untuk aktivitas harianmu.</p>
+        </div>
+    </section>
+
+    <!-- Filter Kategori -->
+    <section class="container filter-section">
+        <button class="filter-btn active" onclick="filterProducts('all')">Semua</button>
+        <button class="filter-btn" onclick="filterProducts('running')">Running</button>
+        <button class="filter-btn" onclick="filterProducts('casual')">Casual</button>
+        <button class="filter-btn" onclick="filterProducts('basket')">Basket</button>
+    </section>
+
+    <!-- Katalog Produk -->
+    <main class="container">
+        <div id="product-list" class="product-grid">
+            <!-- Produk akan di-render otomatis oleh app.js -->
+        </div>
+    </main>
+
+    <!-- Modal Keranjang Belanja -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Keranjang Belanja</h3>
+                <span class="close-btn" id="close-cart">&times;</span>
+            </div>
+            <div id="cart-items" class="cart-items">
+                <!-- Item keranjang akan muncul di sini -->
+            </div>
+            <div class="cart-footer">
+                <div class="total-price">Total: <span id="cart-total">Rp 0</span></div>
+                <button id="checkout-btn" class="checkout-btn">Checkout via WhatsApp</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
